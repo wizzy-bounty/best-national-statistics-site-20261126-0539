@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara in Numbers — Indonesia National Statistics</title>
+<meta name="description" content="A compact national statistics site for Indonesia: people, economy, regions, wellbeing, environment, and downloadable indicators.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#overview" aria-label="Nusantara in Numbers home">
+    <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span><strong>Nusantara in Numbers</strong><small>Indonesia national statistics</small></span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="#overview" data-route="overview">Overview</a>
+    <a href="#people" data-route="people">People</a>
+    <a href="#economy" data-route="economy">Economy</a>
+    <a href="#regions" data-route="regions">Regions</a>
+    <a href="#wellbeing" data-route="wellbeing">Wellbeing</a>
+    <a href="#environment" data-route="environment">Environment</a>
+    <a href="#data" data-route="data">Data</a>
+  </nav>
+  <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <a href="#overview">Overview</a><a href="#people">People</a><a href="#economy">Economy</a><a href="#regions">Regions</a><a href="#wellbeing">Wellbeing</a><a href="#environment">Environment</a><a href="#data">Data</a>
+</nav>
+<main id="app" tabindex="-1"></main>
+<footer class="footer">
+  <div>
+    <strong>How to read this site</strong>
+    <p>Every headline figure carries a source and year. BPS is Statistics Indonesia; WB-WDI is the World Bank World Development Indicators. National BPS poverty and unemployment use Indonesian definitions and are not mixed with modelled international series.</p>
+  </div>
+  <div>
+    <strong>Sources used</strong>
+    <p>BPS releases and projections · World Bank WDI · Ministry of Health SSGI 2024 · OECD Economic Surveys: Indonesia 2024 · UN population estimates via WDI.</p>
+  </div>
+  <div>
+    <strong>Download</strong>
+    <p>The Data page exports the visible indicator table as CSV from your browser. No account, no tracking, no network request is needed after this page loads.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
