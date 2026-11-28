@@ -12,6 +12,7 @@ rmSync(join(out, 'dossier.json'), { force: true });
 mkdirSync(out, { recursive: true });
 cpSync(join(root, 'app'), join(out, 'app'), { recursive: true });
 cpSync(join(root, 'screenshots'), join(out, 'screenshots'), { recursive: true });
+// Keep dossier.json exactly as buildDossier returns it; extra keys would break dossier matching.
 writeFileSync(join(out, 'dossier.json'), buildDossier(out, {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
